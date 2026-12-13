@@ -1,15 +1,57 @@
-📌 Personal Portfolio — Habib Ur Rehman
+# 🚀 Personal Portfolio — Rohit Thakur
 
-Welcome to my Personal Portfolio Website — a modern and responsive frontend developer portfolio showcasing who I am, what I build, and the projects I’m proud of. This site highlights my skills, experience, and selected web projects, all designed and developed with clean UI and best web practices.
+Welcome to my Personal Portfolio Website! I am Rohit Thakur, a Software Engineering student and aspiring Frontend Developer passionate about creating modern, responsive, and user-friendly websites.
 
-🔗 Live Demo: https://habib277672.github.io/Personal-Portfolio/
+This portfolio showcases my technical skills, educational background, projects, and journey as a developer. It represents my creativity, learning, and passion for building attractive and functional web experiences.
 
-💻 About This Project:
+🔗 **Live Demo:** [Add Your Portfolio URL]
 
-This portfolio site is a static, single-page application built for both presentation and practical demonstration of my capabilities in frontend development. It includes:
-About Me — A brief introduction with my professional identity and passion for creativity.
-Projects Showcase — Interactive examples of my work ranging from dynamic apps to static webpages.
-Experience & Education — Timeline of internships and academic background.
-Skills & Tools — Core technologies I use (HTML, CSS, JavaScript, Anime JS, Swiper JS, Git & GitHub).
-Contact Section — Quick links for reaching me professionally.
-This portfolio presents my work in a clear, user-friendly layout that works across devices and screen sizes.
+## 💻 About This Project
+
+This is a modern, responsive, single-page personal portfolio website designed to introduce myself and showcase my frontend development skills.
+
+The portfolio includes:
+
+- **Home Section:** A professional introduction and overview of who I am.
+- **About Me:** Information about my background, education, interests, and career goals.
+- **Skills & Technologies:** Technologies, programming languages, and tools I use.
+- **Projects Showcase:** A collection of my academic and personal projects.
+- **Experience & Education:** My educational journey and professional development.
+- **Testimonials:** Feedback and recommendations.
+- **Contact Section:** Easy ways to connect with me for opportunities and collaborations.
+
+## 🛠️ Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- React JS
+- Tailwind CSS
+- Python
+- Git & GitHub
+- VS Code
+
+## 🎯 Project Goals
+
+- Build a professional online presence.
+- Showcase my frontend development skills.
+- Demonstrate my creativity and problem-solving abilities.
+- Connect with developers, recruiters, and potential collaborators.
+- Continuously improve my development skills through practical projects.
+
+## 📱 Features
+
+- Modern and clean user interface.
+- Fully responsive design.
+- Smooth scrolling and animations.
+- Interactive project showcase.
+- User-friendly navigation.
+- Contact and social media links.
+
+## 👨‍💻 About Me
+
+I am continuously learning and improving my programming and web development skills. I enjoy exploring new technologies, developing practical projects, and turning creative ideas into functional websites.
+
+I am currently looking for opportunities to gain practical experience, improve my technical abilities, and grow as a professional Frontend Developer.
+
+**Thank you for visiting my portfolio!**
